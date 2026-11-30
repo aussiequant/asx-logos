@@ -1,6 +1,6 @@
 # ASX Logos
 
-1,952 company logos, named by ASX ticker. Square 256 × 256 PNGs.
+2,498 company logos, named by ASX ticker. Square 256 × 256 PNGs.
 
 ![Company logos](https://aussiequant.com/images/asx-logos/logo-preview.png)
 
